@@ -1,0 +1,15 @@
+# Environment
+.env
+
+# Binaries
+bin/
+
+# Go build
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Editor directories
+.vscode/
+.idea/
